@@ -24,12 +24,12 @@ const SectionContacto = () => {
 
           {/* CTAs principales */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-            <a href="tel:+543435032674" className="btn-cta-dark">
+            <a href="tel:+5493433006232" className="btn-cta-dark">
               <Phone className="w-5 h-5" />
               Llamá ahora
             </a>
             <a
-              href="https://wa.me/5493435032674"
+              href="https://wa.me/message/LI6QOAL4TMXBM1"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-cta-secondary text-light-foreground border-light-foreground/30 hover:bg-light-foreground/5"

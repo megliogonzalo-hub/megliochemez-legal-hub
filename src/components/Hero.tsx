@@ -38,14 +38,14 @@ const Hero = () => {
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row gap-3">
             <a
-              href="tel:+543435032674"
+              href="tel:+5493433006232"
               className="btn-cta-primary"
             >
               <Phone className="w-5 h-5" />
               Llamá ahora
             </a>
             <a
-              href="https://wa.me/5493435032674"
+              href="https://wa.me/message/LI6QOAL4TMXBM1"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-cta-secondary"

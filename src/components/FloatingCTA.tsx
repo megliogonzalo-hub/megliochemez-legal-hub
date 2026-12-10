@@ -14,7 +14,7 @@ const FloatingCTA = () => {
 
   return (
     <a
-      href="tel:+543435032674"
+      href="tel:+5493433006232"
       className="fixed bottom-6 right-6 z-50
                  flex items-center gap-2 px-5 py-3
                  bg-petrol text-white font-medium text-sm

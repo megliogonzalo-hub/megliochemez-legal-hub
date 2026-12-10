@@ -14,11 +14,11 @@ const Footer = () => {
 
           {/* CTA */}
           <a
-            href="tel:+543435032674"
+            href="tel:+5493433006232"
             className="btn-cta-primary text-sm px-6 py-3 w-fit"
           >
             <Phone className="w-4 h-4" />
-            +54 343 503-2674
+            +54 343 300-6232
           </a>
         </div>
 

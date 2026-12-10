@@ -50,7 +50,7 @@ const Header = () => {
           <div className="hidden md:flex items-center gap-4">
             <span className="text-xs text-muted-foreground">24 hs</span>
             <a
-              href="tel:+543435032674"
+              href="tel:+5493433006232"
               className="btn-cta-primary text-sm px-5 py-2.5"
             >
               <Phone className="w-4 h-4" />
@@ -61,7 +61,7 @@ const Header = () => {
           {/* Mobile: CTA visible + menú */}
           <div className="flex items-center gap-2 md:hidden">
             <a
-              href="tel:+543435032674"
+              href="tel:+5493433006232"
               className="btn-cta-primary text-sm px-4 py-2"
               aria-label="Llamá ahora"
             >
@@ -98,7 +98,7 @@ const Header = () => {
             <div className="flex flex-col gap-3">
               <span className="text-xs text-muted-foreground">Atención 24 hs</span>
               <a
-                href="tel:+543435032674"
+                href="tel:+5493433006232"
                 className="btn-cta-primary justify-center"
                 onClick={() => setIsMenuOpen(false)}
               >
