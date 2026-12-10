@@ -86,7 +86,7 @@ const Privacidad = () => {
               <br />
               Email: megliogonzalo@gmail.com
               <br />
-              Teléfono: +54 343 503-2674
+              Teléfono: +54 343 300-6232
             </p>
           </section>
         </div>
